@@ -4,6 +4,22 @@
 }
 
 body{
+   font-family: Arial;
+text-align: cente;
     background-color: aqua;
-color:aliceblue;
+
+}
+
+input{
+    padding: 10px;
+    width: 200px;
+}
+
+button{
+    padding: 10px;
+    cursor: pointer;
+}
+
+ul{
+    list-style: none;
 }
